@@ -1,0 +1,94 @@
+@keyframes rolarEsquerdaParaDireita {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.letreiro-pro {
+  --cor-destaque: #38bdf8;
+
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  margin-block: 16px;
+  overflow: hidden;
+  padding-block: 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+
+  .letreiro-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: rolarEsquerdaParaDireita 22s linear infinite;
+  }
+
+  .letreiro-grupo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .letreiro-item {
+    display: inline-flex;
+    align-items: center;
+    font-size: clamp(0.8rem, 1.4vw, 0.92rem);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.88);
+    white-space: nowrap;
+    padding-inline: 24px;
+
+    &::after {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--cor-destaque);
+      margin-left: 48px;
+      opacity: 0.9;
+    }
+  }
+
+  &:hover .letreiro-track {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letreiro-pro {
+    mask-image: none;
+    -webkit-mask-image: none;
+
+    .letreiro-track {
+      animation: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .letreiro-grupo[aria-hidden="true"] {
+      display: none;
+    }
+  }
+}

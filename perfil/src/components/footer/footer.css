@@ -1,0 +1,74 @@
+.footerprincipal {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-top: 1%;
+    font-size: .9rem;
+    margin: 10px;
+    padding: 10px;
+    
+    .containerListaFooter {
+        li {
+            display: flex;
+            justify-content: center;
+            color: rgba(138, 138, 138, 1);
+            font-size: 0.7rem;
+            position: relative;
+            align-items: center;
+            flex-direction: column;
+            font-family: Arial, Helvetica, sans-serif;
+            font: caption;
+
+        }
+
+        .cidade {
+            display: flex;
+            position: relative;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+            color: white;
+
+        }
+
+        .localizacoes {
+            color: white;
+            font-size: 1rem;
+            display: flex;
+            position: relative;
+        }
+
+        .semana {
+            display: flex;
+            flex-direction: row;
+            position: relative;
+            color: rgba(240, 214, 122, 1);
+        }
+    }
+}
+
+footer {
+    li span {
+        color: rgba(240, 214, 122, 1);
+
+    }
+
+    li p {
+        color: rgba(138, 138, 138, 1);
+        font-size: 0.9rem;
+    }
+
+    .semana p {
+        margin: auto;
+        width: auto;
+    }
+
+    .footer-ul {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        cursor: context-menu;
+    }
+}

@@ -1,0 +1,86 @@
+
+.linkcontainer {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+ul,
+li,
+a {
+  text-decoration: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 16px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.meu-container {
+  background-color: rgba(21, 21, 21, 1);
+  border: 3px solid rgba(24, 24, 24, 0.9);
+  border-radius: 16px;
+  margin-top: 15px;
+  width: 387px;
+  max-width: 100%;
+}
+
+nav .bi-arrow-right {
+  margin-left: auto;
+  color: rgba(242, 216, 123, 1);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+nav .icones {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2A261F;
+  color: rgba(242, 216, 123, 1);
+  border-radius: 12px;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+i {
+  font-size: 1.4rem;
+}
+
+.textos h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+.textos p {
+  font-size: 0.875rem;
+ font-family: Arial, Helvetica, sans-serif;
+   color: rgba(255, 255, 255, 0.5);
+  margin: 4px 0 0 0;
+}
+
+/* Hover unificado no link inteiro */
+.linkPerfil:hover {
+  background-color: rgba(200, 163, 49, 1);
+  color: #000;
+}
+
+.linkPerfil:hover .textos p,
+.linkPerfil:hover .bi-arrow-right {
+  color: #000;
+}
+
+.linkPerfil:hover .bi-arrow-right {
+  transform: translateX(4px);
+}
