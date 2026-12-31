@@ -1,7 +1,7 @@
 import Perfil from './components/Box/Perfil';
 import Logo from './components/logo/Logo';
 import Titulo from './components/TituloSub/titulo';
-import Footer from './components/footer/footer';
+import Footer from './components/footer/Footer';
 import './App.css'
 
 import Destaque from './components/Letreiro/ler';
