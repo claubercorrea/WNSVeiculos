@@ -6,7 +6,7 @@ export default function Logo() {
     return (
         <div className="containerLogo">
             {logos.map((itens) => (
-                <img className='logoImagem' key={itens.logoImg} src={itens.logoImg} />
+                <img className='w-16 logoImagem md:w-32 lg:w-48' key={itens.logoImg} src={itens.logoImg} />
 
             ))}
         </div>

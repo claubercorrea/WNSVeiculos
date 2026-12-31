@@ -9,9 +9,9 @@ const itens = [
 
 export default function LetreiroDestaque() {
   return (
-    <div className="letreiro-pro" role="region" aria-label="Compramos e vendemos seminovos">
+    <div className="letreiro-pro md:max-xl:flex" role="region" aria-label="Compramos e vendemos seminovos">
       <div className="letreiro-track">
-        <div className="letreiro-grupo">
+        <div className="letreiro-grupo  ">
           {itens.map((item) => (
             <span className="letreiro-item" key={item.id}>
               {item.texto}

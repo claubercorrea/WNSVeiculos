@@ -33,7 +33,7 @@ export default function Footer() {
 
 
                         </li>
-                           <p className='cidade' style={{marginTop:10}}>{item.localizacao}</p>
+                           <p className='cidade global-roda'>{item.localizacao}</p>
                     </div>
                     
                 ))}

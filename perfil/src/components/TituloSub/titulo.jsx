@@ -1,29 +1,21 @@
-import '../TituloSub/css/titulo.css'
+import '../TituloSub/css/titulo.css';
 
-export default function Titulo(){
-const titulo =[
-    {id:1, titulo:'WN Veículos'},
-    {id:2, sub:'Encontre o veiculo ideal e  fale  com a gente agora  mesmo.'}
-]
+export default function Titulo() {
+  return (
+    <div className="container-titulo">
+      <div className="containerTitulo">
+        <h1 className="TituloPrincipal">WN</h1>
+      </div>
 
-return(
+      <div className="containerveiculos">
+        <h1 className="TituloVeiculos">Veículos</h1>
+      </div>
 
-    <>  
-    {titulo.map((titulos)=>(
-        
-        <div className="container-titulo" key={titulos.id}>
-            <div className='containerTitulo'><h1 className='TituloPrincipal'> {titulos.titulo} </h1></div>
-             <div className='containersub'><h4 className='SubPrincipal'>{titulos.sub}</h4></div>
-
-        </div>
-        
-        
-    ))}
-
-   
-    </>
-
-  
-)
-
+      <div className="containersub">
+        <h4 className="SubPrincipal">
+          Encontre o veículo ideal e fale com a gente agora mesmo.
+        </h4>
+      </div>
+    </div>
+  );
 }

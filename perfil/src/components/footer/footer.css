@@ -59,6 +59,10 @@ footer {
         color: rgba(138, 138, 138, 1);
         font-size: 0.9rem;
     }
+      li{
+        word-spacing:10%;
+        padding-block: 0.1%;
+      }
 
     .semana p {
         margin: auto;

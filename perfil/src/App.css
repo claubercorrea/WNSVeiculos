@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 * {
   margin: 0;
   padding: 0;
@@ -28,52 +30,82 @@ body {
 @media (max-width: 480px) {
   body {
     padding: 20px;
- 
-
-  .meu-container {
     max-width: 100vw;
-    width: 100%;
+    width: auto;
     height: auto;
-  }
 
-  .container-titulo {
-    margin-left: auto;
-    margin-right: auto;
 
-    .SubPrincipal {
-      font-size: .9rem;
-      width: 53%;
-      margin: auto;
+    .meu-container {
+      max-width: 100vw;
+      width: 100%;
+      height: auto;
+      margin-top: 2%;
     }
 
-  }
+    .container-titulo {
+      margin-left: auto;
+      margin-right: auto;
 
-  .TituloPrincipal {
-    font-size: 1.5rem;
-    width: min-content;
-    text-align: center;
-  }
-
-  .containerLogo {
-    .logoImagem {
-      width: 129px;
-      height: 127px;
-    }
-  }
-
-  .footerprincipal {
-    .footer-ul {
-      font-size: 0.9rem;
+      .SubPrincipal {
+        font-size: .9rem;
+        width: 53%;
+        margin: 0 auto;
+        margin-top: -5%;
+      }
     }
 
-     .containerListaFooter,
-     .semana,
-    .localizacoes {
-      font-size: 0.9rem;
+    .TituloPrincipal {
+      font-size: 1.5rem;
+      width: min-content;
+      text-align: center;
     }
 
+    .containerLogo {
+      .logoImagem {
+        width: 129px;
+        height: 127px;
+      }
+    }
+
+    .footerprincipal {
+      .footer-ul {
+        font-size: 0.9rem;
+        
+      }
+      li{
+        word-spacing:10%;
+        padding-block: 0.4%;
+      }
+      
+      
+
+      .containerListaFooter,
+      .semana,
+      .localizacoes {
+        font-size: 0.8rem;
+      }
+
+  
+    }
+
+    nav a {
+      padding: .3rem
+    }
+
+    .textos {
+
+      h3,
+      p {
+        font-size: .9rem;
+      }
+    }
+
+ul.containerLista {
+    margin-top: 5%;
+}
+
   }
- }
+
 }
 
 /* ============================================
