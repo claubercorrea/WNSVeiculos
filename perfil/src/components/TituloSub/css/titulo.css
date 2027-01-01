@@ -37,8 +37,9 @@ cursor:default;
   justify-content: center;
   gap: 15px;
   width: 100%;
-  max-width: 300px; /* Controla até onde os traços esticam */
+  max-width: 300px; 
   margin: 5px 0;
+          text-transform: uppercase;
 }
 
 .containerveiculos .TituloVeiculos::before,
