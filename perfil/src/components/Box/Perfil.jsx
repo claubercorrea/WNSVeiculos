@@ -6,7 +6,7 @@ export default function Perfil() {
   const opcoes = Data();
 
   return (
-    <nav className="d-sm-inline-flex linkcontainer">
+    <nav className="linkcontainer">
       <div className="containerPerfil">
         <ul className="containerLista">
           {opcoes.map((item) => (
