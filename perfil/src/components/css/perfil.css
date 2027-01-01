@@ -26,14 +26,13 @@ nav a {
 }
 
 .meu-container {
-  background-color: rgba(21, 21, 21, 1);
-  border: 3px solid rgba(24, 24, 24, 0.9);
-  border-radius: 16px;
-  margin-top: 15px;
-  width: 387px;
-  max-width: 100%;
+    background-color: rgba(21, 21, 21, 1);
+    border: 3px solid rgba(24, 24, 24, 0.9);
+    border-radius: 16px;
+    margin-top: 2%;
+    width: 100%;
+    max-width: 100vw;
 }
-
 nav .bi-arrow-right {
   margin-left: auto;
   color: rgba(242, 216, 123, 1);

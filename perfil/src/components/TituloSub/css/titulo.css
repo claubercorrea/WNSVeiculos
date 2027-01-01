@@ -1,6 +1,6 @@
 .container-titulo {
   display: flex;
-  flex-direction: column; /* Empilha WN, Veículos e o subtítulo */
+  flex-direction: column; 
   justify-content: center;
   align-items: center;
   width: 100%;
@@ -55,5 +55,5 @@ cursor:default;
   font-size: 1.2rem;
   font-family: serif;
   text-align: center;
-  margin-top: 8px;
+  margin-top: -1%;
 }
