@@ -30,7 +30,7 @@ export default function Data() {
     },
     {
       id: 5,
-      href: "#",
+      href: "https://maps.app.goo.gl/5t5ngw2pW83QWt9k8",
       nome: "Nossa localização",
       sub: "Como chegar até a loja",
       icone: "bi bi-geo-alt-fill",
