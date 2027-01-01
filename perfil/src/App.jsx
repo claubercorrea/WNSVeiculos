@@ -10,6 +10,7 @@ function App() {
 
   return (
     <>
+
       <Logo />
       <Titulo />
        <Destaque />
