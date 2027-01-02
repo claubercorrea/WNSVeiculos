@@ -25,5 +25,11 @@ function App() {
 
   )
 }
-
+document.querySelectorAll('body *').forEach(el => {
+  const r = el.getBoundingClientRect();
+  if (r.right > document.documentElement.clientWidth + 1 || r.left < -1) {
+    el.style.outline = '2px solid red';
+    console.log(el.className, Math.round(r.width), el);
+  }
+}); 
 export default App
