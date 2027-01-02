@@ -46,8 +46,8 @@ nav .icones {
   background-color: #2A261F;
   color: rgba(242, 216, 123, 1);
   border-radius: 12px;
-  width: 48px;
-  height: 48px;
+    width: 3rem;
+    height: 3rem;
   flex-shrink: 0;
 }
 

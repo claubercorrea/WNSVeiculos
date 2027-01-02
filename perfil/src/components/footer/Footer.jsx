@@ -4,7 +4,7 @@ export default function Footer() {
         { id: 0, local          :'Estamos em Vila Velha,ES' },
         { id: 1, diasSemana     :'Seg–Sex: ', semana: '08:30 às 18:30' },
         { id: 2, final          :'Sáb: ', finalDeSemana: '09:00 às 13:00' },
-        { id: 3, localizacao    :' VILA VELHA,ES' },
+        { id: 3, localizacao    :' VILA VELHA, ES-BR' },
 
 
 

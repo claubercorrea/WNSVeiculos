@@ -1,16 +1,23 @@
 @import "tailwindcss";
 
 @layer base {
+
   *,
   *::before,
   *::after {
     box-sizing: border-box;
   }
 
-  body {
+  html {
+    overflow-x: clip;
+  }
+
+  body,
+  #root {
     background-color: rgba(9, 9, 9, 1);
     color: #fff;
     min-height: 100dvh;
+    min-width: 0;
     width: 100%;
     padding: 16px;
     margin: 0 auto;
@@ -18,17 +25,14 @@
     flex-direction: column;
     align-items: center;
     gap: 24px;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 }
 
-/* ============================================
-   Mobile (ate 480px)
-   ============================================ */
+/* Mobile (até 480px) */
 @media (max-width: 480px) {
   body {
     padding: 20px;
-    min-height: 100dvh;
   }
 
   .logoImagem,
@@ -38,8 +42,13 @@
   }
 
   .letreiro-pro {
-    width: 100%;
+    display: flex;
+    width: 90vw;
     max-width: 100%;
+    min-width: 0;
+    margin-inline: auto;
+    margin-block: 0;
+    overflow: hidden;
   }
 
   .letreiro-pro .letreiro-grupo span {
@@ -72,8 +81,9 @@
 
   .container-titulo .SubPrincipal {
     font-size: 0.9rem;
-    width: 53%;
-    margin: -1% auto 0;
+    width: 100%;
+    max-width: 32ch;
+    margin: 0.25rem auto 0;
   }
 
   .TituloPrincipal {
@@ -92,9 +102,13 @@
   }
 
   footer .semana p,
-  footer .cidade p,
-  footer .localizacoes h5 {
+  footer .cidade p {
     font-size: 0.7rem;
+  }
+
+  footer .localizacoes h5 {
+    font-size: 0.82rem;
+    margin-top: 0.5rem;
   }
 
   .linkcontainer {
@@ -120,9 +134,7 @@
   }
 }
 
-/* ============================================
-   Tablets em pe (481px a 768px)
-   ============================================ */
+/* Tablets em pé (481px a 768px) */
 @media (min-width: 481px) and (max-width: 768px) {
   body {
     max-width: 720px;
@@ -181,6 +193,12 @@
     padding: 4px;
   }
 
+  .semana p {
+    margin: 10px;
+    width: auto;
+
+  }
+
   i {
     font-size: 1rem;
   }
@@ -204,13 +222,12 @@
     font-size: 0.9rem;
     margin: 0;
     padding: 10px;
+
   }
 }
 
-/* ============================================
-   Tablets deitados e Notebooks (a partir de 1024px)
-   ============================================ */
-@media (min-width: 1024px) {
+/* Tablets deitados e Notebooks (769px a 1279px) */
+@media (min-width: 769px) {
   body {
     max-width: 960px;
     margin: 0 auto;
@@ -228,9 +245,7 @@
   }
 }
 
-/* ============================================
-   Desktops / Monitores grandes (a partir de 1280px)
-   ============================================ */
+/* Desktops / Monitores grandes (a partir de 1280px) */
 @media (min-width: 1280px) {
   body {
     max-width: 1200px;
