@@ -11,6 +11,7 @@ body {
   margin-top: -1%;
   width: auto;
   height: auto;
+  max-height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -25,116 +26,210 @@ body {
 
 
 /* ============================================
-   2. Celulares grandes (a partir de 480px)
+   Mobile (ate 480px)
    ============================================ */
 @media (max-width: 480px) {
   body {
     padding: 20px;
-    max-width: 100vw;
-    width: auto;
+    max-width: 100%;
+    width: 100%;
     height: auto;
-       overflow-x: hidden;
-       
-.letreiro-pro{
-  width: auto;
-  max-width: 100vw;
+    overflow-x: hidden;
+    
+  }
+.logoImagem {
+    width: 7rem;
+    height: 7rem;
 }
+  .letreiro-pro {
+    width: 100%;
+    max-width: 100%;
+  
+    .letreiro-grupo{
+  span{
+      display: inline-flex;
+      font-size: 0.7rem;
+    }
+    }  
+    
+  }
 
 
-.containerveiculos .TituloVeiculos {
+  .containerveiculos .TituloVeiculos {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 15px;
     width: 100%;
     max-width: 300px;
-    margin: 1%;
-    margin-top: -3%;
+    margin: -3% 1% 1%;
     padding: 2%;
-}
-    .meu-container {
-      max-width: 100vw;
-      width: 100%;
-      height: auto;
-      margin-top: 2%;
-    }
-
-    .container-titulo {
-      margin-left: auto;
-      margin-right: auto;
-
-      .SubPrincipal {
-        font-size: .9rem;
-        width: 53%;
-        margin: 0 auto;
-        margin-top: -1%;
-      }
-    }
-
-    .TituloPrincipal {
-      font-size: 1.5rem;
-      width: min-content;
-      text-align: center;
-      
-    }
-
-    .containerLogo {
-      .logoImagem {
-        width: 129px;
-        height: 127px;
-      }
-    }
-
-    .footerprincipal {
-      .footer-ul {
-        font-size: 0.9rem;
-        
-      }
-      li{
-        word-spacing:10%;
-        padding-block: 0.4%;
-      }
-      
-      
-
-      .containerListaFooter,
-      .semana,
-      .localizacoes {
-        font-size: 0.8rem;
-      }
-
-  
-    }
-
-    nav a {
-      padding: .2rem
-    }
-
-    .textos {
-
-      h3,
-      p {
-        font-size: .9rem;
-      }
-    }
-
-ul.containerLista {
-    margin-top: 5%;
-}
-
+    font-size: 1rem;
   }
 
+  .meu-container {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    margin-top: 2%;
+  }
+
+  .container-titulo {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .container-titulo .SubPrincipal {
+    font-size: 0.9rem;
+    width: 53%;
+    margin: -1% auto 0;
+  }
+
+  .TituloPrincipal {
+    font-size: 1rem;
+    width: auto;
+    text-align: center;
+  }
+
+  .containerLogo .logoImagem {
+    width: 129px;
+    height: 127px;
+  }
+
+  .footerprincipal .footer-ul {
+            font-size: 0.8rem;
+        margin: -2% 3.9rem;
+        display: flex;
+        position: relative;
+        flex-direction: column;
+    }
+    
+  }
+footer{
+
+  li {
+    word-spacing: 0.2em;
+    padding-block: 0.4%;
+  }
+
+  .semana p,.cidade p,.localizacoes h5{
+
+    font-size: .8rem;
+  }
 }
 
+
+
+.linkcontainer{
+      margin-top: -2%;
+}
+  nav a {
+    padding: 0.2rem;
+            margin-top: -1%;
+  }
+
+  .textos h3,
+  .textos p {
+    font-size: 0.8rem;
+  }
+
+  ul.containerLista {
+    margin-top: 5%;
+  }
+  i {
+    font-size: .9rem;
+}
+
+
+
 /* ============================================
-   3. Tablets em pé (a partir de 768px)
+   3. Tablets em pe (481px a 768px)
    ============================================ */
 @media (min-width: 481px) and (max-width: 768px) {
   body {
     max-width: 720px;
     margin: 0 auto;
     padding: 24px;
+    box-sizing: border-box;
+
+    .containerveiculos .TituloVeiculos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      width: 100%;
+      max-width: 300px;
+      margin: -1% 1% 1%;
+      /* padding: 2%; */
+    }
+
+
+    .containerListaFooter {
+      p {
+        font-size: .8rem;
+      }
+      /* .localizacoes{
+        font-size: 6rem;
+      } */
+
+    }
+
+    .letreiro-pro{
+      display: flex;
+      position: relative;
+      max-width: 100vw;
+      width: auto;
+
+          .letreiro-item {
+            font-size: .8rem;
+          }
+    }
+
+
+    .SubPrincipal {
+    color: rgb(161, 159, 159);
+    font-weight: bold;
+    font-size: 1rem;
+
   }
+
+  .container-titulo{
+    h1,.TituloPrincipal{
+      font-size: 1.3rem;
+      margin-top:-2%;
+    }
+    
+
+
+  }
+
+.textos{
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  p{
+    font-size: 0.9rem;
+  }
+
+
+}
+  nav a{
+    padding: -2%
+  }
+  i {
+    font-size: 1rem;
+}
+
+footer{
+  h5{
+    font-size:0.8rem;
+  }
+}
+
+.meu-container{
+      height: auto;
+} 
+
 
 }
 
@@ -144,7 +239,19 @@ ul.containerLista {
 @media (min-width: 1024px) {
   body {
     max-width: 960px;
+    margin: 0 auto;
   }
+  .letreiro-pro{
+      display: flex;
+      position: relative;
+      max-width: 100vw;
+      width: auto;
+
+          .letreiro-item {
+            font-size: .8rem;
+          }
+    }
+ 
 }
 
 /* ============================================
@@ -152,6 +259,21 @@ ul.containerLista {
    ============================================ */
 @media (min-width: 1280px) {
   body {
-    max-width: 1200vw;
+    max-width: 1200px;
+    margin: 0 auto;
+
+      .letreiro-pro{
+      display: flex;
+      position: relative;
+      max-width: 100vw;
+      width: auto;
+
+          .letreiro-item {
+            font-size: .8rem;
+          }
+    }
   }
+
+  
+}
 }

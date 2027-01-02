@@ -56,7 +56,7 @@ i {
 }
 
 .textos h3 {
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 600;
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
@@ -82,4 +82,9 @@ i {
 
 .linkPerfil:hover .bi-arrow-right {
   transform: translateX(4px);
+}
+
+
+.containerLista{
+ margin-top: 5%;
 }

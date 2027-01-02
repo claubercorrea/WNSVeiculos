@@ -1,7 +1,7 @@
 export default function ItemPerfil({ href, icone, nome, sub }) {
   return (
     <li className="lista meu-container">
-      <a href={href} target="_blank" className="linkPerfil">
+      <a href={href} target="_blank" className="linkPerfil" >
         <div className="icones">
           <i className={icone}></i>
         </div>

@@ -20,7 +20,7 @@ export default function Footer() {
                 {rodape.map((item) => (
                     <div className='containerListaFooter' key={item.id}>
                         <li className='localizacoes'>
-                            {item.local}
+                            <h5>{item.local}</h5>
 
                         </li>
                         <li className='semana'>
@@ -33,7 +33,7 @@ export default function Footer() {
 
 
                         </li>
-                           <p className='cidade global-roda'>{item.localizacao}</p>
+                           <p className='cidade '>{item.localizacao}</p>
                     </div>
                     
                 ))}
